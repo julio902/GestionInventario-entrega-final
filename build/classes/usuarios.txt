@@ -1,0 +1,5 @@
+Administrador;admin@confectexctg.com;Discodurode1ter@;administrador
+Almacenista;almacen@confectexctg.com;123;almacenista
+Vendedor;vendedor@confectexctg.com;123;vendedor
+acsvz<AEV>;acsvz<aev>@confectexctg.com;Aczcdvasvzv12.;administrador
+julio;julio@confectexctg.com;Julio123.;administrador

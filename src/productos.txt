@@ -1,0 +1,3 @@
+PRD-003;camisa enecon;tela coa260 ignifuga;20;50000.0;100000.0
+PRD-004;enterizo tabarca;tela ignifuga coa260;40;156000.0;214000.0
+PRD-005;camisa tenaris;prenda administrativa con tela dexter;40;60000.0;150000.0

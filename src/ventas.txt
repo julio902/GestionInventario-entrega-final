@@ -1,0 +1,9 @@
+V-001,Vendedor,1005562686,julio,3125529762,camisa enecon,10,1000000.0
+V-002,Vendedor,5485188,juan,3145158451,camisa enecon,2,200000.0
+V-002,Vendedor,5485188,juan,3145158451,camisa tenaris,50,7500000.0
+V-002,Vendedor,5485188,juan,3145158451,enterizo tabarca,10,2140000.0
+V-003,Vendedor,58188519846,andres,3116857845,camisa enecon,1,100000.0
+V-004,Vendedor,184965956,julio,3198925455,enterizo tabarca,2,428000.0
+V-005,Vendedor,51841529285,julian,3054555956,camisa enecon,5,500000.0
+V-005,Vendedor,51841529285,julian,3054555956,camisa tenaris,10,1500000.0
+V-005,Vendedor,51841529285,julian,3054555956,enterizo tabarca,8,1712000.0
